@@ -25,4 +25,4 @@ HeadsUp | 16 | 7 | 77 | 100 | 54.5
 Stockfish | 7 | 16 | 77 | 100 | 45.5
 
 #### D. Games
-[Games records in pgn format](../blob/master/tests/games/)
+[Games records in pgn format](../blob/master/tests/games/ponder_on_test_1_tc_60s_plus_0.1s.pgn)
