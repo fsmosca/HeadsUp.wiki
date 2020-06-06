@@ -10,7 +10,7 @@ Stockfish|||Stockfish 11||1|128
 #### B. Tournament Conditions
 Name | Value
 --- | ---
-Manager | Cutechess-cli
+Manager | Cutechess-cli, concurrency 2 without adjudications
 Time Control | 60s+0.1s
 Ponder | ON
 Opening set | headsup_50openings.pgn
