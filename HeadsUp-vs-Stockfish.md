@@ -13,7 +13,7 @@ Name | Value
 Manager | Cutechess-cli, concurrency 2 without adjudications
 Time Control | 60s+0.1s
 Ponder | ON
-Opening set | headsup_50openings.pgn
+Opening set | [headsup_50openings.pgn](../blob/master/docs/)
 System | i7-2600K, 3.4 Ghz, 12 GB RAM, 4 cores, 8 threads
 OS | Windows 10
 
